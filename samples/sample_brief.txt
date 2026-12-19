@@ -1,0 +1,53 @@
+[Organization]
+Name: Riverbend Youth Collective
+Type: 501(c)(3) public charity
+Founded: 2014
+Staff: 6
+Annual budget: 850000
+UEI: K9J2PL7HQ1
+Indirect rate: 12%
+
+[Program]
+Name: After-School STEM Lab
+Need: 120 students in the north corridor have no STEM program within walking distance of their school, and their math scores trail the district average by 14 points.
+Target: 120 students in grades 6 to 8 at three north-corridor schools
+Objectives: Serve 120 students in two cohorts, raise attendance from 62 percent to 80 percent, and complete 90 percent of the sixteen-week session
+
+[Funding]
+Funder: Lakeside Community Foundation
+Grant program: Youth STEM Access Initiative
+Amount: 75000
+Deadline: 2027-03-15
+Portal: online application, 12 pages of narrative, three references
+
+[Prior funding]
+Current funders: City Education Fund 40000, Meyer Family Trust 25000
+Past awards: Northside Rotary 10000 in 2024
+
+[Outcomes]
+Last year: 210 students served, 78 percent completed the session, 91 percent of families said the club changed how their child feels about science
+
+[Partners]
+Partners: Northside Middle School, Northside Public Library, two volunteer mentor boards
+
+[Budget]
+Salaries 42000
+Fringe 9000
+Staff training 3500
+Materials and supplies 6000
+Program activities 4000
+Participant support 2000
+Travel 1500
+Evaluation 2000
+
+[Narrative]
+Riverbend Youth Collective has run after-school STEM clubs since 2014. We know what happens when a student gets one. Our clubs run after the last bell at three schools, two afternoons a week, with a trained college mentor and a paid teaching assistant.
+
+Last year 210 students took part and 78 percent finished the full sixteen-week session. We surveyed families at the end of each term. Ninety-one percent said the club changed how their child feels about science class. We asked three principals for a letter of support and each one sent one.
+
+The remaining gap is the students in the north corridor. The nearest club is a bus ride away, so they simply do not come. District math scores in those three schools trail the district average by 14 points. The schools tell us the same thing every year: students who cannot get to a club after school are the students we lose.
+
+This request funds one new site for two years. We will serve 120 students in grades 6 to 8. We will hire one part-time site lead. We will run the full sixteen-week session twice a year, in fall and spring. Mentors track attendance every week and report to families every month. We will measure attendance, completion and a short confidence survey at the end of each session, and we will send the foundation a written summary every six months.
+
+We are asking 75000 dollars. Salaries and fringe cover the site lead and part of two mentors. Materials cover kits for 120 students across two cohorts. Evaluation covers two survey rounds and the written reporting. Our current funders, the City Education Fund and the Meyer Family Trust, fund the three existing sites, and both have renewed for two more years.
+

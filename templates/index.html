@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Forge - grant application readiness workbench</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Grant Forge</h1>
+    <p class="tag">Paste a grant brief. Get a scored readiness review, a real budget, a workback timeline, an attachments list and a first draft narrative.</p>
+  </div>
+  <div class="badges">
+    <span class="badge">local first</span>
+    <span class="badge">no API keys</span>
+    <span class="badge">no network calls</span>
+  </div>
+</header>
+
+<main>
+  <section class="pane brief-pane">
+    <h2>1. The brief</h2>
+    <p class="hint">Sections in square brackets, fields as Key: value, budget lines as Label 12000.</p>
+    <textarea id="brief" spellcheck="false" placeholder="[Organization]
+Name: Riverbend Youth Collective"></textarea>
+    <div class="row">
+      <button id="analyze" class="primary">Analyze brief</button>
+      <button id="sample">Load sample</button>
+      <button id="clear" class="ghost">Clear</button>
+    </div>
+    <div id="error" class="error hidden"></div>
+    <h2>Brief format</h2>
+    <pre class="format">[Organization]
+Name: Riverbend Youth Collective
+Type: 501(c)(3) public charity
+Founded: 2014
+Staff: 6
+Annual budget: 850000
+UEI: K9J2PL7H
+Indirect rate: 12%
+
+[Program]
+Name: After-School STEM Lab
+Need: the problem, with numbers
+Target: 120 students in grades 6-8
+Objectives: each goal as a number with a date
+
+[Funding]
+Funder: Lakeside Community Foundation
+Grant program: Youth STEM Access Initiative
+Amount: 75000
+Deadline: 2027-03-15
+Portal: online application
+
+[Prior funding]
+Current funders: City Education Fund 40000
+
+[Outcomes]
+Last year: 210 students served
+
+[Budget]
+Salaries 42000
+Fringe 9000
+Materials and supplies 6000
+
+[Narrative]
+Your narrative paragraph here.</pre>
+  </section>
+
+  <section class="pane result-pane">
+    <div id="empty" class="empty">
+      <p>No brief analyzed yet.</p>
+      <p class="dim">Everything runs on this machine. The brief never leaves the app.</p>
+    </div>
+    <div id="result" class="hidden">
+      <div class="scorecard">
+        <div class="score"><span id="score">0</span><small>/100</small></div>
+        <div class="verdict">
+          <h2 id="verdict"></h2>
+          <p id="verdict-note"></p>
+          <p id="caps" class="caps"></p>
+        </div>
+        <div class="actions">
+          <button data-export="md" class="primary">Export Markdown</button>
+          <button data-export="json">JSON</button>
+          <button data-export="csv">Budget CSV</button>
+          <button id="save" class="ghost">Save to log</button>
+        </div>
+      </div>
+      <div id="axes" class="axes"></div>
+      <div class="tabs">
+        <button class="tab active" data-panel="findings">Findings</button>
+        <button class="tab" data-panel="budget">Budget</button>
+        <button class="tab" data-panel="narrative">Narrative</button>
+        <button class="tab" data-panel="timeline">Timeline</button>
+        <button class="tab" data-panel="checklist">Checklist</button>
+        <button class="tab" data-panel="outline">Outline</button>
+        <button class="tab" data-panel="draft">Draft</button>
+        <button class="tab" data-panel="log">Log</button>
+      </div>
+      <div id="panel-findings" class="panel"></div>
+      <div id="panel-budget" class="panel hidden"></div>
+      <div id="panel-narrative" class="panel hidden"></div>
+      <div id="panel-timeline" class="panel hidden"></div>
+      <div id="panel-checklist" class="panel hidden"></div>
+      <div id="panel-outline" class="panel hidden"></div>
+      <div id="panel-draft" class="panel hidden"></div>
+      <div id="panel-log" class="panel hidden"></div>
+    </div>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
+
